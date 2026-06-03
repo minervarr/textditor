@@ -1,0 +1,54 @@
+{
+  "buildFiles": [
+    "C:\\Users\\incxiuefb\\Documents\\Files\\clone\\textidor\\app\\src\\main\\cpp\\CMakeLists.txt",
+    "C:\\Users\\incxiuefb\\Documents\\Files\\clone\\textidor\\app\\src\\main\\cpp\\vulkan_canvas_engine\\vulkan_font_engine\\app\\src\\main\\freetype\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\PPProgam\\android_sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\incxiuefb\\Documents\\Files\\clone\\textidor\\app\\.cxx\\Debug\\553q6h3o\\x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\PPProgam\\android_sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\incxiuefb\\Documents\\Files\\clone\\textidor\\app\\.cxx\\Debug\\553q6h3o\\x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "freetype::@96957e95d729942f8bb0": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "freetype",
+      "output": "C:\\Users\\incxiuefb\\Documents\\Files\\clone\\textidor\\app\\.cxx\\Debug\\553q6h3o\\x86_64\\freetype\\libfreetyped.a"
+    },
+    "native_app_glue::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "native_app_glue",
+      "output": "C:\\Users\\incxiuefb\\Documents\\Files\\clone\\textidor\\app\\.cxx\\Debug\\553q6h3o\\x86_64\\libnative_app_glue.a"
+    },
+    "textidor::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "textidor",
+      "output": "C:\\Users\\incxiuefb\\Documents\\Files\\clone\\textidor\\app\\build\\intermediates\\cxx\\Debug\\553q6h3o\\obj\\x86_64\\libtextidor.so",
+      "runtimeFiles": []
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "C:\\PPProgam\\android_sdk\\ndk\\29.0.14206865\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe",
+      "cppCompilerExecutable": "C:\\PPProgam\\android_sdk\\ndk\\29.0.14206865\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe"
+    }
+  },
+  "cFileExtensions": [
+    "c"
+  ],
+  "cppFileExtensions": [
+    "cpp",
+    "cc"
+  ]
+}

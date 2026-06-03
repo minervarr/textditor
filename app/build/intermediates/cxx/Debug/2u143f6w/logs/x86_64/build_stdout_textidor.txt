@@ -1,0 +1,10 @@
+ninja: Entering directory `C:\Users\incxiuefb\Documents\Files\clone\textidor\app\.cxx\Debug\2u143f6w\x86_64'
+[1/9] Building CXX object CMakeFiles/textidor.dir/vulkan_canvas_engine/app/src/main/cpp/input_handler.cc.o
+[2/9] Building CXX object CMakeFiles/textidor.dir/vulkan_canvas_engine/app/src/main/cpp/undo_redo.cc.o
+[3/9] Building CXX object CMakeFiles/textidor.dir/JniBridge.cpp.o
+[4/9] Building CXX object CMakeFiles/textidor.dir/vulkan_canvas_engine/app/src/main/cpp/text_buffer.cc.o
+[5/9] Building CXX object CMakeFiles/textidor.dir/vulkan_canvas_engine/app/src/main/cpp/text_editor.cc.o
+[6/9] Building CXX object CMakeFiles/textidor.dir/main.cpp.o
+[7/9] Building CXX object CMakeFiles/textidor.dir/App.cpp.o
+[8/9] Building CXX object CMakeFiles/textidor.dir/vulkan_canvas_engine/app/src/main/cpp/vulkan_state.cc.o
+[9/9] Linking CXX shared library C:\Users\incxiuefb\Documents\Files\clone\textidor\app\build\intermediates\cxx\Debug\2u143f6w\obj\x86_64\libtextidor.so

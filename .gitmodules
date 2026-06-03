@@ -1,0 +1,3 @@
+[submodule "app/src/main/cpp/vulkan_canvas_engine"]
+	path = app/src/main/cpp/vulkan_canvas_engine
+	url = https://github.com/minervarr/vulkan_canvas_engine

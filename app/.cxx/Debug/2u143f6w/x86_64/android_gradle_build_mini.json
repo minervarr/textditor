@@ -1,0 +1,40 @@
+{
+  "buildFiles": [
+    "C:\\Users\\incxiuefb\\Documents\\Files\\clone\\textidor\\app\\src\\main\\cpp\\CMakeLists.txt",
+    "C:\\Users\\incxiuefb\\Documents\\Files\\clone\\textidor\\app\\src\\main\\cpp\\vulkan_canvas_engine\\vulkan_font_engine\\app\\src\\main\\freetype\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\PPProgam\\android_sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\incxiuefb\\Documents\\Files\\clone\\textidor\\app\\.cxx\\Debug\\2u143f6w\\x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\PPProgam\\android_sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\incxiuefb\\Documents\\Files\\clone\\textidor\\app\\.cxx\\Debug\\2u143f6w\\x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "textidor::@6890427a1f51a3e7e1df": {
+      "artifactName": "textidor",
+      "abi": "x86_64",
+      "output": "C:\\Users\\incxiuefb\\Documents\\Files\\clone\\textidor\\app\\build\\intermediates\\cxx\\Debug\\2u143f6w\\obj\\x86_64\\libtextidor.so",
+      "runtimeFiles": []
+    },
+    "freetype::@96957e95d729942f8bb0": {
+      "artifactName": "freetype",
+      "abi": "x86_64",
+      "output": "C:\\Users\\incxiuefb\\Documents\\Files\\clone\\textidor\\app\\.cxx\\Debug\\2u143f6w\\x86_64\\freetype\\libfreetyped.a",
+      "runtimeFiles": []
+    },
+    "native_app_glue::@6890427a1f51a3e7e1df": {
+      "artifactName": "native_app_glue",
+      "abi": "x86_64",
+      "output": "C:\\Users\\incxiuefb\\Documents\\Files\\clone\\textidor\\app\\.cxx\\Debug\\2u143f6w\\x86_64\\libnative_app_glue.a",
+      "runtimeFiles": []
+    }
+  }
+}

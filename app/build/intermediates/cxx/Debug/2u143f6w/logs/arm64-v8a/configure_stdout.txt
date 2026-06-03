@@ -1,0 +1,4 @@
+-- Could NOT find PkgConfig (missing: PKG_CONFIG_EXECUTABLE) 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: C:/Users/incxiuefb/Documents/Files/clone/textidor/app/.cxx/Debug/2u143f6w/arm64-v8a

@@ -1,0 +1,2 @@
+ninja: Entering directory `C:\Users\incxiuefb\Documents\Files\clone\textidor\app\.cxx\Debug\553q6h3o\arm64-v8a'
+ninja: no work to do.

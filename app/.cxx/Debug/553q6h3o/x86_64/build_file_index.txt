@@ -1,0 +1,2 @@
+C:\Users\incxiuefb\Documents\Files\clone\textidor\app\src\main\cpp\CMakeLists.txt
+C:\Users\incxiuefb\Documents\Files\clone\textidor\app\src\main\cpp\vulkan_canvas_engine\vulkan_font_engine\app\src\main\freetype\CMakeLists.txt
